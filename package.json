@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "type": "module",
   "description": "Twilio Segment's control plane (sources, destinations, pipeline graph, warehouses and syncs, tracking plans, event volume, Reverse ETL, Engage, IAM) as SQL tables in DuckDB.",
